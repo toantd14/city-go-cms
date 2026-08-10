@@ -1,0 +1,10 @@
+node_modules
+dist
+dist-ssr
+.git
+.github
+.gitignore
+Dockerfile
+README.md
+scratch/
+docs/
